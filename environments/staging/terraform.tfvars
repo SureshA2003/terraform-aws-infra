@@ -1,0 +1,10 @@
+aws_region           = "us-east-1"
+vpc_cidr             = "10.20.0.0/16"
+public_subnet_cidrs  = ["10.20.1.0/24", "10.20.2.0/24"]
+private_subnet_cidrs = ["10.20.11.0/24", "10.20.12.0/24"]
+azs                  = ["us-east-1a", "us-east-1b"]
+ec2_instance_type    = "t3.small"
+rds_instance_class   = "db.t3.small"
+key_name             = "staging-keypair"
+db_name              = "appdb"
+db_username          = "dbadmin"
